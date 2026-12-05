@@ -182,8 +182,8 @@
   {
     "owner": "babel",
     "name": "babel",
-    "stars": 44082,
-    "forks": 6084,
+    "stars": 44087,
+    "forks": 6086,
     "language": "TypeScript",
     "description": "🐠 Babel is a compiler for writing next generation JavaScript.",
     "url": "https://github.com/babel/babel"
@@ -389,7 +389,7 @@
   {
     "owner": "jamiebuilds",
     "name": "babel-handbook",
-    "stars": 12083,
+    "stars": 12082,
     "forks": 1745,
     "language": null,
     "description": ":blue_book: A guided handbook on how to use Babel and how to create plugins for Babel.",
@@ -965,7 +965,7 @@
   {
     "owner": "jamiebuilds",
     "name": "react-loadable",
-    "stars": 16489,
+    "stars": 16490,
     "forks": 757,
     "language": "JavaScript",
     "description": ":hourglass_flowing_sand: A higher order component for loading components with promises.",
@@ -1145,8 +1145,8 @@
   {
     "owner": "jamiebuilds",
     "name": "tailwindcss-animate",
-    "stars": 3012,
-    "forks": 64,
+    "stars": 3011,
+    "forks": 65,
     "language": "JavaScript",
     "description": "A Tailwind CSS plugin for creating beautiful animations",
     "url": "https://github.com/jamiebuilds/tailwindcss-animate"
@@ -1181,7 +1181,7 @@
   {
     "owner": "jamiebuilds",
     "name": "the-super-tiny-compiler",
-    "stars": 28550,
+    "stars": 28547,
     "forks": 2838,
     "language": "JavaScript",
     "description": ":snowman: Possibly the smallest compiler ever",
@@ -1271,7 +1271,7 @@
   {
     "owner": "jestjs",
     "name": "jest",
-    "stars": 45487,
+    "stars": 45490,
     "forks": 6845,
     "language": "TypeScript",
     "description": "Delightful JavaScript Testing.",
@@ -1280,7 +1280,7 @@
   {
     "owner": "lerna",
     "name": "lerna",
-    "stars": 36028,
+    "stars": 36029,
     "forks": 2268,
     "language": "TypeScript",
     "description": "Lerna is a fast, modern build system for managing and publishing multiple JavaScript/TypeScript packages from the same repository.",
@@ -1307,8 +1307,8 @@
   {
     "owner": "meta",
     "name": "flow",
-    "stars": 22325,
-    "forks": 1896,
+    "stars": 22322,
+    "forks": 1897,
     "language": "Rust",
     "description": "Adds static typing to JavaScript to improve developer productivity and code quality.",
     "url": "https://github.com/meta/flow"
@@ -1316,7 +1316,7 @@
   {
     "owner": "parcel-bundler",
     "name": "parcel",
-    "stars": 44039,
+    "stars": 44036,
     "forks": 2336,
     "language": "Rust",
     "description": "The zero configuration build tool for the web. 📦🚀",
@@ -1380,7 +1380,7 @@
     "owner": "styled-components",
     "name": "babel-plugin-polished",
     "stars": 136,
-    "forks": 6,
+    "forks": 7,
     "language": "JavaScript",
     "description": "Compile polished helper functions at build time",
     "url": "https://github.com/styled-components/babel-plugin-polished"
@@ -1389,7 +1389,7 @@
     "owner": "styled-components",
     "name": "styled-theming",
     "stars": 1167,
-    "forks": 25,
+    "forks": 26,
     "language": "JavaScript",
     "description": "Create themes for your app using styled-components",
     "url": "https://github.com/styled-components/styled-theming"
