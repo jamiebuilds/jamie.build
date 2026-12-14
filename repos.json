@@ -11,8 +11,8 @@
   {
     "owner": "atlassian",
     "name": "jest-in-case",
-    "stars": 1061,
-    "forks": 20,
+    "stars": 1060,
+    "forks": 21,
     "language": "JavaScript",
     "description": "Jest utility for creating variations of the same test",
     "url": "https://github.com/atlassian/jest-in-case"
@@ -227,7 +227,7 @@
   {
     "owner": "boltpkg",
     "name": "bolt",
-    "stars": 2429,
+    "stars": 2428,
     "forks": 97,
     "language": "JavaScript",
     "description": "⚡️ Super-powered JavaScript project management",
@@ -389,7 +389,7 @@
   {
     "owner": "jamiebuilds",
     "name": "babel-handbook",
-    "stars": 12083,
+    "stars": 12082,
     "forks": 1744,
     "language": null,
     "description": ":blue_book: A guided handbook on how to use Babel and how to create plugins for Babel.",
@@ -965,7 +965,7 @@
   {
     "owner": "jamiebuilds",
     "name": "react-loadable",
-    "stars": 16489,
+    "stars": 16487,
     "forks": 756,
     "language": "JavaScript",
     "description": ":hourglass_flowing_sand: A higher order component for loading components with promises.",
@@ -1181,8 +1181,8 @@
   {
     "owner": "jamiebuilds",
     "name": "the-super-tiny-compiler",
-    "stars": 28544,
-    "forks": 2838,
+    "stars": 28543,
+    "forks": 2837,
     "language": "JavaScript",
     "description": ":snowman: Possibly the smallest compiler ever",
     "url": "https://github.com/jamiebuilds/the-super-tiny-compiler"
@@ -1271,8 +1271,8 @@
   {
     "owner": "jestjs",
     "name": "jest",
-    "stars": 45460,
-    "forks": 6775,
+    "stars": 45458,
+    "forks": 6776,
     "language": "TypeScript",
     "description": "Delightful JavaScript Testing.",
     "url": "https://github.com/jestjs/jest"
@@ -1280,7 +1280,7 @@
   {
     "owner": "lerna",
     "name": "lerna",
-    "stars": 36031,
+    "stars": 36029,
     "forks": 2266,
     "language": "TypeScript",
     "description": "Lerna is a fast, modern build system for managing and publishing multiple JavaScript/TypeScript packages from the same repository.",
@@ -1299,7 +1299,7 @@
     "owner": "marionettejs",
     "name": "marionette",
     "stars": 7048,
-    "forks": 1234,
+    "forks": 1233,
     "language": "JavaScript",
     "description": "A JavaScript library for structured interfaces, with explicit ownership and lifecycle. Built for agent-led development. Canonical Marionette repository; v4 history is preserved on the v4 branch.",
     "url": "https://github.com/marionettejs/marionette"
@@ -1307,7 +1307,7 @@
   {
     "owner": "meta",
     "name": "flow",
-    "stars": 22325,
+    "stars": 22326,
     "forks": 1898,
     "language": "Rust",
     "description": "Adds static typing to JavaScript to improve developer productivity and code quality.",
@@ -1316,7 +1316,7 @@
   {
     "owner": "parcel-bundler",
     "name": "parcel",
-    "stars": 44033,
+    "stars": 44035,
     "forks": 2342,
     "language": "Rust",
     "description": "The zero configuration build tool for the web. 📦🚀",
@@ -1370,7 +1370,7 @@
   {
     "owner": "projectorjs",
     "name": "projector-spawn",
-    "stars": 3,
+    "stars": 2,
     "forks": 0,
     "language": "JavaScript",
     "description": "Spawn processes with ease",
@@ -1424,7 +1424,7 @@
   {
     "owner": "yarnpkg",
     "name": "yarn",
-    "stars": 41459,
+    "stars": 41454,
     "forks": 2692,
     "language": "JavaScript",
     "description": "The 1.x line is frozen - features and bugfixes now happen on https://github.com/yarnpkg/berry",
