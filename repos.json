@@ -182,8 +182,8 @@
   {
     "owner": "babel",
     "name": "babel",
-    "stars": 44091,
-    "forks": 6001,
+    "stars": 44122,
+    "forks": 5941,
     "language": "TypeScript",
     "description": "🐠 Babel is a compiler for writing next generation JavaScript.",
     "url": "https://github.com/babel/babel"
@@ -210,7 +210,7 @@
     "owner": "babel",
     "name": "website",
     "stars": 782,
-    "forks": 1402,
+    "forks": 1401,
     "language": "TypeScript",
     "description": ":globe_with_meridians: The Babel documentation website",
     "url": "https://github.com/babel/website"
@@ -1182,7 +1182,7 @@
     "owner": "jamiebuilds",
     "name": "the-super-tiny-compiler",
     "stars": 28541,
-    "forks": 2837,
+    "forks": 2838,
     "language": "JavaScript",
     "description": ":snowman: Possibly the smallest compiler ever",
     "url": "https://github.com/jamiebuilds/the-super-tiny-compiler"
@@ -1226,7 +1226,7 @@
   {
     "owner": "jamiebuilds",
     "name": "unstated-next",
-    "stars": 4178,
+    "stars": 4177,
     "forks": 137,
     "language": "TypeScript",
     "description": "200 bytes to never think about React state management libraries ever again",
@@ -1244,7 +1244,7 @@
   {
     "owner": "jamiebuilds",
     "name": "VisibilityObserver",
-    "stars": 53,
+    "stars": 52,
     "forks": 0,
     "language": "TypeScript",
     "description": "Experimental API for observing the visible box of an element",
@@ -1271,8 +1271,8 @@
   {
     "owner": "jestjs",
     "name": "jest",
-    "stars": 45460,
-    "forks": 6776,
+    "stars": 45473,
+    "forks": 6724,
     "language": "TypeScript",
     "description": "Delightful JavaScript Testing.",
     "url": "https://github.com/jestjs/jest"
@@ -1280,7 +1280,7 @@
   {
     "owner": "lerna",
     "name": "lerna",
-    "stars": 36025,
+    "stars": 36023,
     "forks": 2267,
     "language": "TypeScript",
     "description": "Lerna is a fast, modern build system for managing and publishing multiple JavaScript/TypeScript packages from the same repository.",
@@ -1299,7 +1299,7 @@
     "owner": "marionettejs",
     "name": "marionette",
     "stars": 7052,
-    "forks": 1233,
+    "forks": 1236,
     "language": "JavaScript",
     "description": "A JavaScript library for structured interfaces, with explicit ownership and lifecycle. Built for agent-led development. Canonical Marionette repository; v4 history is preserved on the v4 branch.",
     "url": "https://github.com/marionettejs/marionette"
@@ -1316,8 +1316,8 @@
   {
     "owner": "parcel-bundler",
     "name": "parcel",
-    "stars": 44033,
-    "forks": 2350,
+    "stars": 44031,
+    "forks": 2346,
     "language": "Rust",
     "description": "The zero configuration build tool for the web. 📦🚀",
     "url": "https://github.com/parcel-bundler/parcel"
@@ -1424,10 +1424,10 @@
   {
     "owner": "yarnpkg",
     "name": "yarn",
-    "stars": 41450,
+    "stars": 41449,
     "forks": 2689,
     "language": "JavaScript",
-    "description": "The 1.x line is frozen - features and bugfixes now happen on https://github.com/yarnpkg/berry",
+    "description": "The 1.x line is frozen - features and bugfixes now happen on https://github.com/yarnpkg/zpm",
     "url": "https://github.com/yarnpkg/yarn"
   }
 ]
