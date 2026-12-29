@@ -210,7 +210,7 @@
     "owner": "babel",
     "name": "website",
     "stars": 782,
-    "forks": 1403,
+    "forks": 1404,
     "language": "TypeScript",
     "description": ":globe_with_meridians: The Babel documentation website",
     "url": "https://github.com/babel/website"
@@ -335,7 +335,7 @@
   {
     "owner": "cloudflare",
     "name": "cf-ui",
-    "stars": 1289,
+    "stars": 1288,
     "forks": 78,
     "language": "JavaScript",
     "description": ":gem: Cloudflare UI Framework",
@@ -389,7 +389,7 @@
   {
     "owner": "jamiebuilds",
     "name": "babel-handbook",
-    "stars": 12082,
+    "stars": 12081,
     "forks": 1741,
     "language": null,
     "description": ":blue_book: A guided handbook on how to use Babel and how to create plugins for Babel.",
@@ -776,7 +776,7 @@
   {
     "owner": "jamiebuilds",
     "name": "itsy-bitsy-data-structures",
-    "stars": 8558,
+    "stars": 8557,
     "forks": 591,
     "language": "JavaScript",
     "description": ":european_castle: All the things you didn't know you wanted to know about data structures",
@@ -965,7 +965,7 @@
   {
     "owner": "jamiebuilds",
     "name": "react-loadable",
-    "stars": 16486,
+    "stars": 16485,
     "forks": 755,
     "language": "JavaScript",
     "description": ":hourglass_flowing_sand: A higher order component for loading components with promises.",
@@ -1127,7 +1127,7 @@
   {
     "owner": "jamiebuilds",
     "name": "spectacle-code-slide",
-    "stars": 4119,
+    "stars": 4120,
     "forks": 161,
     "language": "JavaScript",
     "description": ":metal: Present code with style",
@@ -1181,8 +1181,8 @@
   {
     "owner": "jamiebuilds",
     "name": "the-super-tiny-compiler",
-    "stars": 28544,
-    "forks": 2837,
+    "stars": 28543,
+    "forks": 2836,
     "language": "JavaScript",
     "description": ":snowman: Possibly the smallest compiler ever",
     "url": "https://github.com/jamiebuilds/the-super-tiny-compiler"
@@ -1200,7 +1200,7 @@
     "owner": "jamiebuilds",
     "name": "tinykeys",
     "stars": 4109,
-    "forks": 88,
+    "forks": 89,
     "language": "TypeScript",
     "description": "A tiny (~650 B) & modern library for keybindings.",
     "url": "https://github.com/jamiebuilds/tinykeys"
@@ -1217,7 +1217,7 @@
   {
     "owner": "jamiebuilds",
     "name": "unstated",
-    "stars": 7705,
+    "stars": 7706,
     "forks": 259,
     "language": "JavaScript",
     "description": "State so simple, it goes without saying",
@@ -1272,7 +1272,7 @@
     "owner": "jestjs",
     "name": "jest",
     "stars": 45473,
-    "forks": 6729,
+    "forks": 6734,
     "language": "TypeScript",
     "description": "Delightful JavaScript Testing.",
     "url": "https://github.com/jestjs/jest"
@@ -1316,8 +1316,8 @@
   {
     "owner": "parcel-bundler",
     "name": "parcel",
-    "stars": 44037,
-    "forks": 2333,
+    "stars": 44038,
+    "forks": 2334,
     "language": "Rust",
     "description": "The zero configuration build tool for the web. 📦🚀",
     "url": "https://github.com/parcel-bundler/parcel"
@@ -1388,7 +1388,7 @@
   {
     "owner": "styled-components",
     "name": "styled-theming",
-    "stars": 1167,
+    "stars": 1168,
     "forks": 26,
     "language": "JavaScript",
     "description": "Create themes for your app using styled-components",
@@ -1424,7 +1424,7 @@
   {
     "owner": "yarnpkg",
     "name": "yarn",
-    "stars": 41444,
+    "stars": 41446,
     "forks": 2688,
     "language": "JavaScript",
     "description": "The 1.x line is frozen - features and bugfixes now happen on https://github.com/yarnpkg/zpm",
