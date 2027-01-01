@@ -182,8 +182,8 @@
   {
     "owner": "babel",
     "name": "babel",
-    "stars": 44107,
-    "forks": 5939,
+    "stars": 44106,
+    "forks": 5940,
     "language": "TypeScript",
     "description": "🐠 Babel is a compiler for writing next generation JavaScript.",
     "url": "https://github.com/babel/babel"
@@ -209,8 +209,8 @@
   {
     "owner": "babel",
     "name": "website",
-    "stars": 782,
-    "forks": 1406,
+    "stars": 783,
+    "forks": 1407,
     "language": "TypeScript",
     "description": ":globe_with_meridians: The Babel documentation website",
     "url": "https://github.com/babel/website"
@@ -776,7 +776,7 @@
   {
     "owner": "jamiebuilds",
     "name": "itsy-bitsy-data-structures",
-    "stars": 8555,
+    "stars": 8554,
     "forks": 591,
     "language": "JavaScript",
     "description": ":european_castle: All the things you didn't know you wanted to know about data structures",
@@ -821,8 +821,8 @@
   {
     "owner": "jamiebuilds",
     "name": "license",
-    "stars": 107,
-    "forks": 5,
+    "stars": 108,
+    "forks": 6,
     "language": null,
     "description": "The MIT license (with personal exceptions)",
     "url": "https://github.com/jamiebuilds/license"
@@ -1127,7 +1127,7 @@
   {
     "owner": "jamiebuilds",
     "name": "spectacle-code-slide",
-    "stars": 4120,
+    "stars": 4119,
     "forks": 161,
     "language": "JavaScript",
     "description": ":metal: Present code with style",
@@ -1145,8 +1145,8 @@
   {
     "owner": "jamiebuilds",
     "name": "tailwindcss-animate",
-    "stars": 3010,
-    "forks": 65,
+    "stars": 3008,
+    "forks": 66,
     "language": "JavaScript",
     "description": "A Tailwind CSS plugin for creating beautiful animations",
     "url": "https://github.com/jamiebuilds/tailwindcss-animate"
@@ -1181,7 +1181,7 @@
   {
     "owner": "jamiebuilds",
     "name": "the-super-tiny-compiler",
-    "stars": 28541,
+    "stars": 28542,
     "forks": 2836,
     "language": "JavaScript",
     "description": ":snowman: Possibly the smallest compiler ever",
@@ -1272,7 +1272,7 @@
     "owner": "jestjs",
     "name": "jest",
     "stars": 45463,
-    "forks": 6737,
+    "forks": 6742,
     "language": "TypeScript",
     "description": "Delightful JavaScript Testing.",
     "url": "https://github.com/jestjs/jest"
@@ -1281,7 +1281,7 @@
     "owner": "lerna",
     "name": "lerna",
     "stars": 36018,
-    "forks": 2269,
+    "forks": 2268,
     "language": "TypeScript",
     "description": "Lerna is a fast, modern build system for managing and publishing multiple JavaScript/TypeScript packages from the same repository.",
     "url": "https://github.com/lerna/lerna"
@@ -1316,10 +1316,10 @@
   {
     "owner": "parcel-bundler",
     "name": "parcel",
-    "stars": 44039,
+    "stars": 44038,
     "forks": 2336,
     "language": "Rust",
-    "description": "The zero configuration build tool for the web. 📦🚀",
+    "description": "The batteries-included build tool for the web. 📦🚀",
     "url": "https://github.com/parcel-bundler/parcel"
   },
   {
@@ -1406,7 +1406,7 @@
   {
     "owner": "Thinkmill",
     "name": "react-markings",
-    "stars": 878,
+    "stars": 877,
     "forks": 39,
     "language": "JavaScript",
     "description": "**Markdown** in <Components/>, <Components/> in **Markdown**",
@@ -1424,7 +1424,7 @@
   {
     "owner": "yarnpkg",
     "name": "yarn",
-    "stars": 41443,
+    "stars": 41441,
     "forks": 2688,
     "language": "JavaScript",
     "description": "The 1.x line is frozen - features and bugfixes now happen on https://github.com/yarnpkg/zpm",
